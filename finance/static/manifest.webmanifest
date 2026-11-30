@@ -1,0 +1,19 @@
+{
+  "name": "Nosso Mês — finanças a dois",
+  "short_name": "Nosso Mês",
+  "description": "Painel financeiro compartilhado para acompanhar salários, despesas e o dinheiro livre do casal.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f1eb",
+  "theme_color": "#f2f0ea",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
